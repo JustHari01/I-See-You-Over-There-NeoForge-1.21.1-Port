@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+[[mods]]
+modId="icuoverthere"
+version="1.0.5-alpha.1"
+displayName="I See You Over There! (Unofficial NeoForge Port)"
+authors="Estecka; unofficial adaptation by Hari_Porter"
+displayURL="https://modrinth.com/mod/i-see-you-over-there/version/VSbA3NZl"
+description="Unofficial AI-assisted port. Scales already-loaded objects with real projection FOV. Automatic entity tracking applies only to the ordinary unpublished local integrated game. No changes to a remote server."
+[[dependencies.icuoverthere]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.268]"
+ordering="NONE"
+side="BOTH"
+[[dependencies.icuoverthere]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+[[mixins]]
+config="i-see-you-over-there.mixins.json"

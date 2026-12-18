@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "dev.hariporter.icuoverthere.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ProjectionFovMixin",
+    "EntityDistanceMixin",
+    "BlockDistanceMixin",
+    "BeaconDistanceMixin",
+    "PrivateTrackingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
